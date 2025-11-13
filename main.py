@@ -16,6 +16,8 @@ class Main:
         
     def ejecutar(self, pDemo):
 
+        print("linea metida en el branch")
+
         # Método principal que orquesta el flujo del juego.
         # 1. Inicializa los tableros de barcos para la máquina y el usuario.
         # 2. Permite al usuario elegir si coloca sus barcos manualmente o de forma aleatoria.
